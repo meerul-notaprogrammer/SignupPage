@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import leafImage from 'figma:asset/331b91e4dc5f72d640fbd0457651f1a50af832db.png';
+import leafImage from '../../assets/331b91e4dc5f72d640fbd0457651f1a50af832db.png';
 
 const quotes = [
   { text: "Self Healing is just like giving panadol to the plant", author: "Nazri Salleh" },
