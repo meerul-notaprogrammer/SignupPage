@@ -179,3 +179,24 @@
     line-height: 1.5;
   }
 }
+
+@layer base {
+  .log-in-button,
+  button[data-login] {
+    background-color: transparent;
+    color: var(--foreground);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.5rem 1.25rem;
+  }
+
+  .get-started-button,
+  button[data-get-started] {
+    background-color: #22c55e; /* Bright green */
+    color: #000000;
+    border: none;
+    border-radius: var(--radius);
+    padding: 0.5rem 1.25rem;
+    font-weight: var(--font-weight-medium);
+  }
+}

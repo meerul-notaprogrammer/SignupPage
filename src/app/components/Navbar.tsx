@@ -34,9 +34,13 @@ export function Navbar({ darkMode, setDarkMode }: NavbarProps) {
 
           {/* Logo */}
           <div className="flex items-center gap-2">
-            <img src={logoImg} alt="AFASA" className="h-6 w-auto object-contain dark:mix-blend-screen dark:brightness-110" />
-            <span className="text-sm font-extrabold tracking-tight text-slate-900 dark:text-white">AFASA</span>
-          </div>
+  {/* Orange mountain/triangle icon */}
+  <svg className="h-6 w-6" viewBox="0 0 24 24" fill="none">
+    <path d="M12 2L2 22h20L12 2z" fill="#ff8c42" stroke="#ff8c42" strokeWidth="1.5" strokeLinejoin="miter"/>
+    <path d="M12 8L6 18h12L12 8z" fill="#cc6f33"/>
+  </svg>
+  <span className="text-sm font-extrabold tracking-tight text-slate-900 dark:text-white">AFASA</span>
+</div>
         </div>
 
         {/* Desktop Nav */}
